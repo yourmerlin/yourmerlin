@@ -8,7 +8,7 @@
   with a background in media arts, human-computer interaction, and design, i build
   experimental software and design projects that balance **play, software optimization, and accessibility**.
 
-  🌐 [portfolio](https://iluvmy.computer) · 💼 [linkedin](https://linkedin.com/in/YOUR-HANDLE](https://www.linkedin.com/in/senrique/)) · 📄 [resume](LINK)
+  🌐 [portfolio](https://iluvmy.computer) · 💼 [linkedin](https://linkedin.com/in/YOUR-HANDLE](https://www.linkedin.com/in/senrique/)) · 📄 [resume](https://luvly.computer/enriquez_resume_2027.pdf)
 
   ### ✦ currently researching
   - 🧵 algorithmic textiles

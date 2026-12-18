@@ -20,6 +20,7 @@
   |---|---|---|
   | [computers.json](https://iluvmy.computer) | public 3D archive of people's personal computers | react, r3f, webgl, photogrammetry |
   | [then i \<br/>](https://luvly.computer/work/then-i-br) | installation + data viz: a 3D body scan glitched by live heart rate | opengl, c++, data visualization, react |
+  | [personal website](https://luvly.computer/) | my digital home | react, webgl, web dev + design |
   ### ✦ tools
   UI/UX · react · three.js / react three fiber · opengl · c++ · javascript · blender · figma · python · arduino · adobe creative cloud
   

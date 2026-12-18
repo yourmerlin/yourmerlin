@@ -12,7 +12,7 @@
 
   ### ✦ currently researching
   - 🧵 algorithmic textiles
-  - 🖥️  web interactivity with WebGL && computer graphics
+  - 🖥️  web interactivity with WebGL/WebGPU && computer graphics
   - 📚 an open-source curriculum for learning creative technology
 
   ### ✦ featured work
